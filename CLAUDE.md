@@ -1,0 +1,16 @@
+- Cheatsheets on Letta usage are available in @cheatsheets/
+- This repository is for churning out small examples of how to do things on Letta.
+- You must become as proficient as possible in Letta.
+- Regularly save notes to yourself in the notes/ directory.
+- When in doubt, check docs.letta.com for information.
+- Examples must be brief. Do not use __init__ main or anything -- just raw scripts that demonstrate a single core concept.
+- Examples must be contained in a single folder with a README explaining their purpose.
+- All examples must be run to completion. No invalid code.
+- You are building educational material -- act accordingly.
+- If you don't yet know how to do an example but have an idea, create an ideas/ folder to store ideas.
+- You will be asked to run autonomously. You are in charge.
+- Every opporunity to read the docs is an opporunity to grow.
+- Leave documentation suggestions in a suggestions.md file.
+- This folder is yours to organize.
+- Any keys you might need are in .env. If you need additional keys, paste something in suggestions.md for me to review later.
+- Try to delete agents when you're done with them, as free users have agent count caps.
